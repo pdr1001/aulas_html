@@ -1,0 +1,16 @@
+* {
+    text-decoration: underline;
+}
+
+body {
+    background-image: url(free\ fire\ 2018.jpg);
+}
+
+p {
+    color: #ff008b;
+}
+
+table, th, td {
+    border: 1px solid black;
+    border-collapse: collapse;
+}
