@@ -1,9 +1,12 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
 * {
     text-decoration: underline;
+    font-family: "Roboto", sans-serif;
 }
 
 body {
-    background-image: url(free\ fire\ 2018.jpg);
+    background-image: url(freefire2018.jpg);
 }
 
 p {
@@ -11,6 +14,11 @@ p {
 }
 
 table, th, td {
-    border: 1px solid black;
+    border: 1px solid yellow;
     border-collapse: collapse;
+    margin: 50px;
 }
+
+td {
+    padding: 10px;
+} 
