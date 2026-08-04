@@ -3,6 +3,9 @@
 * {
     text-decoration: underline;
     font-family: "Roboto", sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
 }
 
 body {
@@ -22,3 +25,47 @@ table, th, td {
 td {
     padding: 10px;
 } 
+
+#caixinha {
+    background-color: blueviolet;
+    width: 100px;
+    height: 200px;
+    position: relative;
+    top: 100px;
+    left: 100px;
+    
+}
+
+#caixote {
+    background-color: red;
+    width: 50px;
+    height: 50px;
+    position: absolute;
+    top: 50%;
+    left: 20%;
+}
+
+#popup {
+    background-color: red;
+    width: 200px;
+    height: 50px;
+    position: fixed;
+    top: 20%;
+    left: 50%;
+}
+
+
+nav {
+    background-color: aqua;
+    padding: 1rem;
+    position: sticky;
+    top: 0%;
+}
+
+#freefire2018 {
+    opacity: 0.5;
+}
+
+#freefire2018:hover {
+    opacity: 1;
+}
