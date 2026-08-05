@@ -9,7 +9,11 @@
 }
 
 body {
-    background-image: url(freefire2018.jpg);
+   /* background-image: url(freefire2018.jpg); */
+   background-repeat: no-repeat;
+   background-position: center center;
+  /* background-size: cover; */
+
 }
 
 p {
@@ -68,4 +72,17 @@ nav {
 
 #freefire2018:hover {
     opacity: 1;
+}
+
+.cabecalho, .rodape {
+    background-color: aquamarine;
+    color: #551a8b;
+}
+
+.lateral {
+    background-color: antiquewhite;
+}
+
+.principal {
+    background-color: bisque;
 }
